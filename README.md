@@ -1,8 +1,5 @@
 # Домашнее задание к занятию 21.11 «Обновление приложений» - Падеев Василий
 
-![answer1]()
-
-
 ### Цель задания
 
 Выбрать и настроить стратегию обновления приложения.
@@ -57,7 +54,7 @@
 ![answer2](https://github.com/Vasiliy-Ser/update_app-s_21.11/blob/0a9060827f262544691b355cc6cdb8b249377eb9/png/2.png)  
 Обновил версию nginx на 1.28 и снова работает:  
 ![answer3](https://github.com/Vasiliy-Ser/update_app-s_21.11/blob/0a9060827f262544691b355cc6cdb8b249377eb9/png/3.png)  
-бновил версию nginx на 1.55:  
+Обновил версию nginx на 1.55:  
 ![answer4](https://github.com/Vasiliy-Ser/update_app-s_21.11/blob/0a9060827f262544691b355cc6cdb8b249377eb9/png/4.png)  
 Проверим доступность nginx:  
 ![answer5](https://github.com/Vasiliy-Ser/update_app-s_21.11/blob/0a9060827f262544691b355cc6cdb8b249377eb9/png/5.png)  
