@@ -10,7 +10,7 @@ spec:
     type: RollingUpdate
     rollingUpdate:
       maxUnavailable: 0     # не убираем ни одного здорового пода
-      maxSurge: 1           # аккуратно добавляем по одному новому поду
+      maxSurge: 5           # аккуратно добавляем по одному новому поду
   selector:
     matchLabels:
       app: nginx-multitool
